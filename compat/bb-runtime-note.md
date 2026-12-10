@@ -1,0 +1,1 @@
+When you mention a skill to the user, write it as `/<name>` without the `bb-global-skills:` namespace, for example `/using-agent-skills`; bb's slash menu lists skills by their bare names. This applies only to text for the user: call your skill tool with whatever name it lists.

@@ -52,6 +52,7 @@ test("delivers every skill to a new top-level thread, honors project choices and
     const all = bundledCatalog().skills.map(skill => skill.canonicalId).sort();
     assert.deepEqual([...delivered.skills].sort(), all);
     assert.ok(delivered.instructions?.startsWith(mirrorConfig.upstream.attribution));
+    assert.match(delivered.instructions ?? "", /without the `bb-global-skills:` namespace/u);
     assert.deepEqual(captured.configure!(context("p1", "thr_parent")).skills, [], "spawned threads get nothing by default");
 
     await handlers.addy_osmani_set_skills({ scope: { kind: "project", projectId: "p1" }, changes: [{ canonicalId: "idea-refine", value: "off" }], cascade: false });
