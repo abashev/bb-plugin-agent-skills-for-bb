@@ -1,0 +1,67 @@
+{
+  "name": "bb-plugin-agent-skills-for-bb",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Addy Osmani's production-grade engineering skills for bb, from spec to ship. Synced daily from addyosmani/agent-skills.",
+  "license": "MIT",
+  "keywords": [
+    "bb-plugin",
+    "skills",
+    "agent-skills",
+    "addy-osmani",
+    "engineering",
+    "tdd",
+    "code-review",
+    "spec-driven-development"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abashev/bb-plugin-agent-skills-for-bb.git"
+  },
+  "engines": {
+    "bb": ">=0.45.0",
+    "bbPluginSdk": ">=0.6.15"
+  },
+  "bb": {
+    "name": "Addy Osmani agent skills for bb",
+    "description": "Addy Osmani's production-grade engineering skills for bb, from spec to ship. Synced daily from addyosmani/agent-skills.",
+    "branding": {
+      "icon": "Layers"
+    },
+    "server": "./server.ts",
+    "app": "./app.tsx",
+    "skills": [
+      "addy-osmani/skills"
+    ]
+  },
+  "bbMarketplace": {
+    "category": "code-and-reviews"
+  },
+  "scripts": {
+    "sync": "node scripts/sync.ts",
+    "verify": "node scripts/verify.ts",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "node --test \"test/**/*.test.ts\"",
+    "check": "npm run typecheck && npm test && npm run verify"
+  },
+  "dependencies": {
+    "@radix-ui/react-checkbox": "^1.3.7",
+    "@radix-ui/react-slot": "^1.3.0",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.216",
+    "@radix-ui/react-dialog": "^1.3.1",
+    "@radix-ui/react-tooltip": "^1.4.1",
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "hono": "^4.13.24",
+    "tailwind-merge": "^3.7.0",
+    "typescript": "^5.7.0"
+  }
+}

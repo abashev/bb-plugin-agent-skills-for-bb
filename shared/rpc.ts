@@ -1,0 +1,66 @@
+import { defineRpcContract } from "@get-bb/plugin-sdk";
+import { z } from "zod";
+import { canonicalIdSchema, catalogSchema } from "./catalog.ts";
+import { conflictChoiceSchema, scanSnapshotSchema, conflictsResponseSchema, providerProbeSchema } from "./conflicts.ts";
+import { arrivalChoiceSchema, globalStateSchema, projectStateSchema, resolvedSkillSchema, scopeSchema, toggleSchema, updateStatusSchema } from "./state.ts";
+
+export * from "./state.ts";
+export * from "./conflicts.ts";
+export { STATE_CHANGED } from "./events.ts";
+
+const okSchema = z.strictObject({ ok: z.literal(true) });
+export const stateResponseSchema = z.strictObject({
+  installedPluginVersion: z.string().optional(),
+  delivery: z.strictObject({ snapshot: scanSnapshotSchema, resolved: z.array(resolvedSkillSchema) }).nullable().optional(),
+  catalog: catalogSchema, global: globalStateSchema, project: projectStateSchema.nullable(),
+  resolved: z.array(resolvedSkillSchema),
+  projects: z.array(z.strictObject({
+    id: z.string(), name: z.string(), mode: z.enum(["inherit", "custom"]), enabled: z.boolean(),
+  })),
+  prerequisites: z.record(z.string(), z.boolean()), update: updateStatusSchema.nullable(), startHereDismissed: z.boolean(),
+  newSkillIds: z.array(canonicalIdSchema).optional(), arrivalChoices: z.record(canonicalIdSchema, arrivalChoiceSchema).optional(),
+});
+export type StateResponse = z.infer<typeof stateResponseSchema>;
+
+export const conflictRpcContract = defineRpcContract({
+  addy_osmani_conflicts: {
+    input: z.strictObject({ projectId: z.string(), refresh: z.boolean().default(false) }),
+    output: conflictsResponseSchema,
+  },
+  addy_osmani_resolve: {
+    input: z.strictObject({ projectId: z.string(), canonicalId: canonicalIdSchema, choice: conflictChoiceSchema }),
+    output: okSchema,
+  },
+});
+
+export const probeRpcContract = defineRpcContract({
+  addy_osmani_record_probe: { input: providerProbeSchema, output: okSchema },
+});
+
+export const rpcContract = defineRpcContract({
+  addy_osmani_state: {
+    input: z.strictObject({ scope: scopeSchema }), output: stateResponseSchema,
+  },
+  addy_osmani_set_skills: {
+    input: z.strictObject({
+      scope: scopeSchema,
+      changes: z.array(z.strictObject({ canonicalId: canonicalIdSchema, value: toggleSchema.nullable() })),
+      cascade: z.boolean().default(false),
+    }),
+    output: z.strictObject({ resolved: z.array(resolvedSkillSchema) }),
+  },
+  addy_osmani_set_master: {
+    input: z.strictObject({ scope: scopeSchema, enabled: z.boolean() }), output: okSchema,
+  },
+  addy_osmani_set_project_mode: {
+    input: z.strictObject({ projectId: z.string(), mode: z.enum(["inherit", "custom"]) }), output: okSchema,
+  },
+  addy_osmani_set_arrival_policy: {
+    input: z.strictObject({ value: z.enum(["default", "off"]) }), output: okSchema,
+  },
+  addy_osmani_dismiss_start_here: {
+    input: z.strictObject({ dismissed: z.boolean() }), output: okSchema,
+  },
+  addy_osmani_mark_seen: { input: z.null(), output: okSchema },
+  addy_osmani_check_updates: { input: z.null(), output: updateStatusSchema },
+});

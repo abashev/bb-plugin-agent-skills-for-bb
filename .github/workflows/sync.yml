@@ -1,0 +1,124 @@
+name: Sync upstream and release
+
+# Daily: mirror addyosmani/agent-skills, then either publish a patch release or open a review PR.
+# On push to main: check, and release package.json's version if it has no tag yet.
+on:
+  schedule:
+    - cron: "17 9 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: addy-osmani-upstream-sync
+  cancel-in-progress: false
+
+env:
+  REVIEW_BRANCH: sync/upstream
+  REVIEW_LABEL: needs-review
+  SUMMARY: ${{ github.workspace }}/../sync-summary.md
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      - name: Configure git
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Mirror upstream
+        id: sync
+        if: github.event_name != 'push'
+        run: npm run sync -- --summary "$SUMMARY"
+
+      - name: Check
+        id: check
+        continue-on-error: true
+        run: npm run check
+
+      - name: Open or update the review pull request
+        if: steps.sync.outputs.changed == 'true' && (steps.sync.outputs.review == 'true' || steps.check.outcome != 'success')
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SHORT: ${{ steps.sync.outputs.upstream_short }}
+          CHECK: ${{ steps.check.outcome }}
+        run: |
+          {
+            cat "$SUMMARY"
+            if [ "$CHECK" != "success" ]; then
+              echo
+              echo "**\`npm run check\` failed on this change.** See the workflow run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+            fi
+            echo
+            echo "Merging this pull request releases the bumped version."
+          } > "$RUNNER_TEMP/pr-body.md"
+          git checkout -B "$REVIEW_BRANCH"
+          npm version patch --no-git-tag-version
+          git add -A
+          { echo "chore(sync): addy-osmani $SHORT (needs review)"; echo; cat "$SUMMARY"; } > "$RUNNER_TEMP/commit-message.txt"
+          git commit -F "$RUNNER_TEMP/commit-message.txt"
+          git push --force origin "$REVIEW_BRANCH"
+          gh label create "$REVIEW_LABEL" --color d93f0b --description "Upstream sync needs a human review" --force || true
+          number=$(gh pr list --head "$REVIEW_BRANCH" --state open --json number --jq '.[0].number')
+          if [ -n "$number" ]; then
+            gh pr edit "$number" --title "Sync addyosmani/agent-skills@$SHORT (needs review)" --body-file "$RUNNER_TEMP/pr-body.md"
+          elif ! gh pr create --base main --head "$REVIEW_BRANCH" --label "$REVIEW_LABEL" \
+              --title "Sync addyosmani/agent-skills@$SHORT (needs review)" --body-file "$RUNNER_TEMP/pr-body.md"; then
+            echo "::warning::Could not open a pull request (allow GitHub Actions to create pull requests in the repository settings). Opening an issue instead."
+            {
+              echo "The upstream sync is on the \`$REVIEW_BRANCH\` branch: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/main...$REVIEW_BRANCH"
+              echo
+              cat "$RUNNER_TEMP/pr-body.md"
+            } > "$RUNNER_TEMP/issue-body.md"
+            gh issue create --label "$REVIEW_LABEL" --title "Sync addyosmani/agent-skills@$SHORT needs review" --body-file "$RUNNER_TEMP/issue-body.md"
+          fi
+
+      - name: Commit the mirrored skills
+        if: steps.sync.outputs.changed == 'true' && steps.sync.outputs.review != 'true' && steps.check.outcome == 'success'
+        env:
+          SHORT: ${{ steps.sync.outputs.upstream_short }}
+        run: |
+          npm version patch --no-git-tag-version
+          git add -A
+          { echo "chore(sync): addy-osmani $SHORT"; echo; cat "$SUMMARY"; } > "$RUNNER_TEMP/commit-message.txt"
+          git commit -F "$RUNNER_TEMP/commit-message.txt"
+          git push origin HEAD:main
+
+      - name: Release
+        if: steps.check.outcome == 'success' && steps.sync.outputs.review != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(node -p "require('./package.json').version")
+          tag="v$version"
+          if git ls-remote --exit-code --tags origin "refs/tags/$tag" >/dev/null; then
+            echo "$tag is already released."
+            exit 0
+          fi
+          node scripts/release-notes.ts "$version" "$SUMMARY" > "$RUNNER_TEMP/release-notes.md"
+          git tag -a "$tag" -m "Addy Osmani agent skills for bb $version"
+          git push origin "$tag"
+          gh release create "$tag" --verify-tag --title "$tag" --notes-file "$RUNNER_TEMP/release-notes.md"
+
+      - name: Fail when checks failed
+        if: steps.check.outcome != 'success'
+        run: |
+          echo "::error::npm run check failed; nothing was released."
+          exit 1
