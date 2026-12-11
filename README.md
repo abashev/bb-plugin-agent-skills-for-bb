@@ -1,5 +1,7 @@
 # Addy Osmani agent skills for bb
 
+Inspired by the [Matt Pocock skills for bb](https://github.com/erikmackinnon/bb-plugin-matt-pocock-skills-for-bb) plugin from [Erik MacKinnon](https://github.com/erikmackinnon).
+
 Use [Addy Osmani's agent skills](https://github.com/addyosmani/agent-skills) in [bb](https://github.com/get-bb), with a page for turning skills on or off globally and per project. This is an **unofficial mirror** of `addyosmani/agent-skills`. Addy's skill text ships unchanged; see the [compatibility notes](compat/README.md) for how it is packaged for bb.
 
 > [!NOTE]
@@ -92,7 +94,6 @@ Things the original [Matt Pocock skills for bb](https://github.com/erikmackinnon
 - **Upstream lifecycle commands.** Upstream ships `/spec`, `/plan`, `/build`, `/test`, `/review`, `/ship`, `/constraints`, `/webperf`, `/a11y` and `/code-simplify` as Claude Code / Gemini commands (`.claude/commands`, `commands/`). bb plugins deliver skills, not commands, so they are not bundled; they could become thin wrapper skills.
 - **Agent personas and hooks.** Upstream's `agents/` (code-reviewer, security-auditor, test-engineer, web-performance-auditor, accessibility-auditor) and `hooks/` (session start, SDD cache, simplify-ignore) are not bundled.
 - **Provider probes.** The `addy_osmani_record_probe` RPC and the "Use Addy's" ordering check (CMP-204) are carried over, but there is no probe harness here to record them, so "Use Addy's" stays unavailable until a probe passes; "Keep both" works.
-- **Marketplace extras.** No screenshots in `bbMarketplace.screenshots` yet.
 
 ## Attribution
 

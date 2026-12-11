@@ -1,3 +1,5 @@
+Inspired by the [Matt Pocock skills for bb](https://github.com/erikmackinnon/bb-plugin-matt-pocock-skills-for-bb) plugin from [Erik MacKinnon](https://github.com/erikmackinnon).
+
 Gives your agents Addy Osmani's agent skills: structured workflows with verification gates for every phase of software work, from spec to ship.
 
 ## What you get

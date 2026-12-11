@@ -1,6 +1,6 @@
 {
   "name": "bb-plugin-agent-skills-for-bb",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "type": "module",
   "description": "Addy Osmani's production-grade engineering skills for bb, from spec to ship. Synced daily from addyosmani/agent-skills.",
   "license": "MIT",
@@ -35,7 +35,14 @@
     ]
   },
   "bbMarketplace": {
-    "category": "code-and-reviews"
+    "category": "code-and-reviews",
+    "screenshots": [
+      "./screenshots/overview.png",
+      "./screenshots/skills.png",
+      "./screenshots/dependencies.png",
+      "./screenshots/project.png",
+      "./screenshots/updates.png"
+    ]
   },
   "scripts": {
     "sync": "node scripts/sync.ts",
