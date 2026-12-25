@@ -52,7 +52,7 @@
       ],
       "requiredBy": [],
       "sourcePath": "skills/accessibility-engineering",
-      "upstreamHash": "efb90707c5768a31bcd546c58011df616f6ba97ec562e5d657826cd790c47fa9",
+      "upstreamHash": "322f6b6578b41cb6ddd0038e672fad18390d3aec8e6aa3a9d86317a86864cb89",
       "userInvoked": false
     },
     {
@@ -85,7 +85,7 @@
       "prereqs": [],
       "requiredBy": [],
       "sourcePath": "skills/api-and-interface-design",
-      "upstreamHash": "01df3b85060f023aa174a97cfcdb68a16e8c0b33b3dc9baf6219f114a42c5aaf",
+      "upstreamHash": "86018cb286059d489b2c10e59275bea8390a0395eb910dcafd6daa546e0f16d9",
       "userInvoked": false
     },
     {
@@ -161,7 +161,7 @@
       ],
       "requiredBy": [],
       "sourcePath": "skills/ci-cd-and-automation",
-      "upstreamHash": "225e0dd91ab84dab8c76f423a8d556338579f8148441d87cdf2cef33b7abdbc0",
+      "upstreamHash": "b4332f25a54793358f19643e5cab4fbf5498be170731c3f7e1a9a3cdb06954de",
       "userInvoked": false
     },
     {
@@ -237,7 +237,7 @@
       ],
       "requiredBy": [],
       "sourcePath": "skills/code-review-and-quality",
-      "upstreamHash": "83b267e4c8d50829b2b96065970897229834838350d62ff4a53f4ea27f329904",
+      "upstreamHash": "0ceb669b4802111e6891e0ec57f813caa711e5d86ad0ce3c486a2971ae60bcec",
       "userInvoked": false
     },
     {
@@ -387,7 +387,7 @@
       ],
       "requiredBy": [],
       "sourcePath": "skills/constraint-driven-development",
-      "upstreamHash": "e8fa8a6b3929df8d25b31fe792eebefdf5137ccad74fed953f9fee04c37e8568",
+      "upstreamHash": "2f3b0a7bfddbd0201551399204991ec5e1063d9fe724af6c7ebdcd383f050bd9",
       "userInvoked": false
     },
     {
@@ -499,7 +499,7 @@
             {
               "line": 188,
               "path": "skills/deprecation-and-migration/SKILL.md",
-              "text": "Each step is independently deployable and reversible: if step 4 misbehaves, roll the code back and `full_name` is still being populated. Treat each phase as a thin vertical slice — see the `incremental-implementation` skill."
+              "text": "Steps 1–4 are independently deployable and reversible: if step 4 misbehaves, roll the code back and `full_name` is still being populated. Step 5 is not: rows written after the app stops writing `name` have no value there, and the drop deletes the rest. Treat each phase as a thin vertical slice — see the `incremental-implementation` skill."
             }
           ],
           "kind": "recommendation"
@@ -508,18 +508,12 @@
       "description": "Manages deprecation and migration. Use when removing old systems, APIs, or features. Use when migrating users from one implementation to another. Use when migrating a database schema in production, such as renaming or dropping a column without downtime (expand/contract). Use when deciding whether to maintain or sunset existing code.",
       "displayName": "Deprecation and Migration",
       "hasScripts": false,
-      "prereqs": [
-        {
-          "kind": "command",
-          "name": "npm",
-          "when": "conditional"
-        }
-      ],
+      "prereqs": [],
       "requiredBy": [
         "git-workflow-and-versioning"
       ],
       "sourcePath": "skills/deprecation-and-migration",
-      "upstreamHash": "34382739478c2364dc5a8a660e2bfa1b40b74a125fb67360a2c2a28e0151bd34",
+      "upstreamHash": "1fc70f276ca909612521d530b1b1549b5f2a364e2f03e0dc1c57b3bb8f40ccfd",
       "userInvoked": false
     },
     {
@@ -644,7 +638,7 @@
       "prereqs": [],
       "requiredBy": [],
       "sourcePath": "skills/frontend-ui-engineering",
-      "upstreamHash": "75cb392c93dd6f3c562e236649b669561c94328329187195707cb4214c75f7b5",
+      "upstreamHash": "2c3a07d0663a5b7652b115347a8615b02df08ddc9455fb702031b1bc93871afb",
       "userInvoked": false
     },
     {
@@ -1030,7 +1024,7 @@
       ],
       "requiredBy": [],
       "sourcePath": "skills/performance-optimization",
-      "upstreamHash": "c678599673d970ed8bf7f6f1013617d14e8a32159f46f965c1bc96606e458114",
+      "upstreamHash": "028f878120ee6e1a23b2a54f8bb07cacb15f0753f129cfdb471501000c9e606b",
       "userInvoked": false
     },
     {
@@ -1116,7 +1110,7 @@
         "source-driven-development"
       ],
       "sourcePath": "skills/security-and-hardening",
-      "upstreamHash": "36e84f3e93a845fcc2ffe279095d4ba5435497df288a01f369ba8e0ba4a6c63c",
+      "upstreamHash": "3f063ff9a7b3189bc0ad4551e1086d1d57ad71e8a42025556d0a802424b3acc1",
       "userInvoked": false
     },
     {
@@ -1165,7 +1159,7 @@
       ],
       "requiredBy": [],
       "sourcePath": "skills/shipping-and-launch",
-      "upstreamHash": "387e836a0f6035a9155d8b68f0238a5e4dc71755bc4a08fada1bfdcd5c8de85f",
+      "upstreamHash": "951c74addaf7718c0244e2430799f62be79a8c3481fb8916c66abb70632ba05c",
       "userInvoked": false
     },
     {
@@ -1228,7 +1222,7 @@
           "canonicalId": "context-engineering",
           "evidence": [
             {
-              "line": 217,
+              "line": 219,
               "path": "skills/spec-driven-development/SKILL.md",
               "text": "Execute tasks one at a time following `skills/incremental-implementation/SKILL.md` (`incremental-implementation`) and `skills/test-driven-development/SKILL.md` (`test-driven-development`). Use `skills/context-engineering/SKILL.md` (`context-engineering`) to load the right spec sections and source files at each step rather than flooding the agent with the entire spec."
             }
@@ -1239,7 +1233,7 @@
           "canonicalId": "incremental-implementation",
           "evidence": [
             {
-              "line": 217,
+              "line": 219,
               "path": "skills/spec-driven-development/SKILL.md",
               "text": "Execute tasks one at a time following `skills/incremental-implementation/SKILL.md` (`incremental-implementation`) and `skills/test-driven-development/SKILL.md` (`test-driven-development`). Use `skills/context-engineering/SKILL.md` (`context-engineering`) to load the right spec sections and source files at each step rather than flooding the agent with the entire spec."
             }
@@ -1255,7 +1249,7 @@
               "text": "> Follow `planning-and-task-breakdown` for the dependency-graph mapping and vertical-slicing mechanics behind these steps; it is the canonical source. The bullets above are a lightweight summary; if they ever diverge, `planning-and-task-breakdown` takes precedence."
             },
             {
-              "line": 205,
+              "line": 207,
               "path": "skills/spec-driven-development/SKILL.md",
               "text": "> Follow `planning-and-task-breakdown` for the full task-sizing and dependency-ordering mechanics; it is the canonical source. The template below is a lightweight inline form; if they ever diverge, `planning-and-task-breakdown` takes precedence."
             }
@@ -1266,7 +1260,7 @@
           "canonicalId": "test-driven-development",
           "evidence": [
             {
-              "line": 217,
+              "line": 219,
               "path": "skills/spec-driven-development/SKILL.md",
               "text": "Execute tasks one at a time following `skills/incremental-implementation/SKILL.md` (`incremental-implementation`) and `skills/test-driven-development/SKILL.md` (`test-driven-development`). Use `skills/context-engineering/SKILL.md` (`context-engineering`) to load the right spec sections and source files at each step rather than flooding the agent with the entire spec."
             }
@@ -1286,7 +1280,7 @@
       ],
       "requiredBy": [],
       "sourcePath": "skills/spec-driven-development",
-      "upstreamHash": "ca5f32d9b256720a7a4daa7bc3d824d99d1d96231309b3414b3af789559040d4",
+      "upstreamHash": "9aed7b12d3d06f930b0dae9f93d65dd71ba4d3b33a6c31a34a468bb5df0c51f7",
       "userInvoked": false
     },
     {
@@ -1329,7 +1323,7 @@
         "spec-driven-development"
       ],
       "sourcePath": "skills/test-driven-development",
-      "upstreamHash": "f72254cd8ad5d8685a98ecf63fd98f3fc57d4b43552e5196e569d90a269da718",
+      "upstreamHash": "ff7372f69eb4dea136dc23f5f8a84c21331f8b5cdee150c3a8ae526001a7e67a",
       "userInvoked": false
     },
     {
@@ -1837,11 +1831,11 @@
   ],
   "upstream": {
     "author": "Addy Osmani",
-    "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
-    "committedAt": "2026-12-03T05:46:18Z",
+    "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+    "committedAt": "2026-12-22T22:03:08Z",
     "license": "MIT",
     "ref": "main",
     "repo": "addyosmani/agent-skills",
-    "version": "0.6.19"
+    "version": "0.6.21"
   }
 }
