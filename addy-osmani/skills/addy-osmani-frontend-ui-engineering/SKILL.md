@@ -296,8 +296,9 @@ function useToggleTask() {
       await queryClient.cancelQueries({ queryKey: ['tasks'] });
       const previous = queryClient.getQueryData(['tasks']);
 
-      queryClient.setQueryData(['tasks'], (old: Task[]) =>
-        old.map(t => t.id === taskId ? { ...t, done: !t.done } : t)
+      // `old` is undefined until the list has loaded; an error here would stop the request
+      queryClient.setQueryData(['tasks'], (old?: Task[]) =>
+        old?.map(t => t.id === taskId ? { ...t, done: !t.done } : t)
       );
 
       return { previous };
@@ -305,6 +306,9 @@ function useToggleTask() {
     onError: (_err, _taskId, context) => {
       queryClient.setQueryData(['tasks'], context?.previous);
     },
+    // Refetch once it settles: onMutate cancelled any fetch in flight, and
+    // the server's copy, not the guess, is what the list should end up showing
+    onSettled: () => queryClient.invalidateQueries({ queryKey: ['tasks'] }),
   });
 }
 ```

@@ -116,30 +116,30 @@
     "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
     "skills/accessibility-engineering/SKILL.md": "75890ff5b6ec110606d023905a2905294b5fd87de60ae7b5f675099ee24dcebe",
     "skills/accessibility-engineering/references/shared/accessibility-checklist.md": "290870b5d6b00d4e359c28c0fb98ea5ac625cd651bde3cbe276d61a39e69d743",
-    "skills/accessibility-engineering/scripts/audit-a11y.sh": "cee1d6a07eba48006da838edbda72d0682aa688616ec9bb61d5555ba5ac811e0",
+    "skills/accessibility-engineering/scripts/audit-a11y.sh": "aeb1011456cb16e54b3bede4ecff04dfcdf25144e2b455752b1e9fd78ad2ce10",
     "skills/addy-osmani-accessibility-engineering/SKILL.md": "23d9a36603ac35a917a2cc35fb19d8b8bd5cdbcfb0e823cc3d602587e3c4b0d8",
     "skills/addy-osmani-accessibility-engineering/references/shared/accessibility-checklist.md": "290870b5d6b00d4e359c28c0fb98ea5ac625cd651bde3cbe276d61a39e69d743",
-    "skills/addy-osmani-accessibility-engineering/scripts/audit-a11y.sh": "cee1d6a07eba48006da838edbda72d0682aa688616ec9bb61d5555ba5ac811e0",
-    "skills/addy-osmani-api-and-interface-design/SKILL.md": "8db57577d44d20e5991b653d543d87c81ae039b0f62623bc13429c2150460d6c",
+    "skills/addy-osmani-accessibility-engineering/scripts/audit-a11y.sh": "aeb1011456cb16e54b3bede4ecff04dfcdf25144e2b455752b1e9fd78ad2ce10",
+    "skills/addy-osmani-api-and-interface-design/SKILL.md": "7069405a02110ff6f07276190e09afceae7d15781f77b2c7dfbe9f7992cb06ec",
     "skills/addy-osmani-browser-testing-with-devtools/SKILL.md": "50e148aeb2d2cc418d070f144caa4a59cecfc510631a79f5cd4a6ba70477e078",
-    "skills/addy-osmani-ci-cd-and-automation/SKILL.md": "06028d8971de3b0bd1ac01c04f4c0fe68670d4f1042d428a77ff4db0ab96e82f",
+    "skills/addy-osmani-ci-cd-and-automation/SKILL.md": "e274be3d46dedad6e34a3fd81245487be3f105b917e8df9fb01c326c175f9800",
     "skills/addy-osmani-code-review-and-quality/SKILL.md": "28783cdaa5fe255be953e5755cc8ab17473cdef57154dfc7ee9047c3f53e72d2",
     "skills/addy-osmani-code-review-and-quality/references/shared/agent-first-clis.md": "3ed1e7200a9abde33a251b9b3f3df5d0886145cf89858829c915f70c9203cb60",
-    "skills/addy-osmani-code-review-and-quality/references/shared/performance-checklist.md": "ce946457d4a502846e781a2747cf6af50bcc79b1957a66dc024f50557e8982e1",
-    "skills/addy-osmani-code-review-and-quality/references/shared/security-checklist.md": "594615c28ae13b90c53bf723aa5d43fd96dc2f0e707b3f56727dc91243a2815a",
-    "skills/addy-osmani-code-simplification/SKILL.md": "8ef42fda28d9abb6d9a9065b6f9f1d44a1be318c62ace42056384ad682b1cfdc",
-    "skills/addy-osmani-constraint-driven-development/SKILL.md": "fb909532f00b7c0f4d810f5d5571b8de0e04f6d454c2061d455a2971c74ff1f6",
-    "skills/addy-osmani-constraint-driven-development/references/floor-guard.md": "db4d4d84a272114bea5dde730119e7ad5f204c23a7610bd31042fa2202e9f2b8",
+    "skills/addy-osmani-code-review-and-quality/references/shared/performance-checklist.md": "2b1b2d239427dfd4a2bcd551f17b64ba890c8c14f2f5e973011b27038f06015f",
+    "skills/addy-osmani-code-review-and-quality/references/shared/security-checklist.md": "f3b3c226fad0c11df5c2e4f658c045064954ced9b5dca460ea92a0c33babf8d0",
+    "skills/addy-osmani-code-simplification/SKILL.md": "84e2d787060aae3cfab76b56e48fe4913baa133b5ec96a75a149b0f99e29e721",
+    "skills/addy-osmani-constraint-driven-development/SKILL.md": "11b78e2b2ad89302b1a2bdabadf5079d4dda6b02680cdece40f461ee136708d6",
+    "skills/addy-osmani-constraint-driven-development/references/floor-guard.md": "f735624ff54327b72b0473e86c6d7a4c73769305ef863449b0f959758beb5710",
     "skills/addy-osmani-constraint-driven-development/scripts/quality-gate.mjs": "460decdd1365c8bedb2538e9e4b7b248693bd78ea662268b314df4f5907d5fc2",
     "skills/addy-osmani-context-engineering/SKILL.md": "dc2b282533a07cbb861619f5362b8683cc05b11a720e0ec5e3b02b8140decee5",
     "skills/addy-osmani-context-engineering/references/shared/agent-first-clis.md": "3ed1e7200a9abde33a251b9b3f3df5d0886145cf89858829c915f70c9203cb60",
-    "skills/addy-osmani-debugging-and-error-recovery/SKILL.md": "f70077071cfa976d86ede2d64cff676b6519496fbbe6205454822e5af8950f6c",
+    "skills/addy-osmani-debugging-and-error-recovery/SKILL.md": "4e672f90f6044eab0ffd0e3d1055d30297f4fb59721445d01de812cf564e560d",
     "skills/addy-osmani-debugging-and-error-recovery/references/shared/agent-first-clis.md": "3ed1e7200a9abde33a251b9b3f3df5d0886145cf89858829c915f70c9203cb60",
-    "skills/addy-osmani-deprecation-and-migration/SKILL.md": "a6bdeaa0884f85a20591037e8733ba143505d7f3066311050692d9858baf1d36",
+    "skills/addy-osmani-deprecation-and-migration/SKILL.md": "ce061989abe347b717833ed17c17a03949a939f9bb68c94818eb2c630087da3d",
     "skills/addy-osmani-documentation-and-adrs/SKILL.md": "721aa527fba7fa51726770570ae9dbcffc2024e452521d99b843c168472c9c60",
     "skills/addy-osmani-doubt-driven-development/SKILL.md": "fe03a91d387fd0bb0bcce3e73f4974f2b096b2d6eda988f9a6fd7e09e4950562",
     "skills/addy-osmani-doubt-driven-development/references/shared/orchestration-patterns.md": "61e543d86f19f86b83074f8c1c769455c7085a2c72dd47b1da21a8c63785be4a",
-    "skills/addy-osmani-frontend-ui-engineering/SKILL.md": "84e293e1b275aa844365a8608443e5618a4f429cbef154b8a2ea0cd9abf46903",
+    "skills/addy-osmani-frontend-ui-engineering/SKILL.md": "932d576cb50888a7717677fea5864ee1a9d952c5851a29734ddd70203de33a4f",
     "skills/addy-osmani-frontend-ui-engineering/references/shared/accessibility-checklist.md": "290870b5d6b00d4e359c28c0fb98ea5ac625cd651bde3cbe276d61a39e69d743",
     "skills/addy-osmani-git-workflow-and-versioning/SKILL.md": "6c86b647b4894e351dad92b4c4cdcdb49a1e84cf941e5b0cff6dbc7138f91f7a",
     "skills/addy-osmani-git-workflow-and-versioning/references/shared/agent-first-clis.md": "3ed1e7200a9abde33a251b9b3f3df5d0886145cf89858829c915f70c9203cb60",
@@ -154,44 +154,44 @@
     "skills/addy-osmani-observability-and-instrumentation/SKILL.md": "02065962cea22e188295ef04c50d0487521afbca164c889fa85f8fa5c6d31ebf",
     "skills/addy-osmani-observability-and-instrumentation/references/shared/observability-checklist.md": "25fcd0e854596a5ab6f11b002050d245bf78f5ae0fcbd1df699b89451ae0e1e8",
     "skills/addy-osmani-performance-optimization/SKILL.md": "c444430451357f92a9c115c541b3bf5f4ca8b8276cfd14bc7e3a4a9a420b9977",
-    "skills/addy-osmani-performance-optimization/references/optimization-patterns.md": "2960077018e29187de159ba026ce4e7e74fd18d52fdef7046f352fc184f78b80",
-    "skills/addy-osmani-performance-optimization/references/shared/performance-checklist.md": "ce946457d4a502846e781a2747cf6af50bcc79b1957a66dc024f50557e8982e1",
+    "skills/addy-osmani-performance-optimization/references/optimization-patterns.md": "49574da9a3bdc55b15779a124cb4bfbc9e61116f5253329b676c88fdaa443550",
+    "skills/addy-osmani-performance-optimization/references/shared/performance-checklist.md": "2b1b2d239427dfd4a2bcd551f17b64ba890c8c14f2f5e973011b27038f06015f",
     "skills/addy-osmani-planning-and-task-breakdown/SKILL.md": "1b60ab16e793580597ea6eb35582f3d754e8c18c9efa7dd7da5735dbf932ad2d",
     "skills/addy-osmani-planning-and-task-breakdown/references/shared/definition-of-done.md": "d1c75d2ae65d2c7a9cd01f93fa8de63e00e75f2fe5d08be224d576157054dcee",
-    "skills/addy-osmani-security-and-hardening/SKILL.md": "ff42d4157ea3345b37c9513e849eb25d36b5dc6414e81f7a27fa1fff3699a52f",
-    "skills/addy-osmani-security-and-hardening/references/hardening-patterns.md": "873ee9a5a7471c09e828923975acb5f2acde3ccabbe53f6d68380e3f8c7508a5",
-    "skills/addy-osmani-security-and-hardening/references/shared/security-checklist.md": "594615c28ae13b90c53bf723aa5d43fd96dc2f0e707b3f56727dc91243a2815a",
+    "skills/addy-osmani-security-and-hardening/SKILL.md": "caaa73a10d4b47989c5911c27ef8e2af22497f66dbc275282699f5500c9ec81c",
+    "skills/addy-osmani-security-and-hardening/references/hardening-patterns.md": "c7ecbd4442818f4885115b37d6610e92e3c980b482a60b05d57c69506c07e745",
+    "skills/addy-osmani-security-and-hardening/references/shared/security-checklist.md": "f3b3c226fad0c11df5c2e4f658c045064954ced9b5dca460ea92a0c33babf8d0",
     "skills/addy-osmani-shipping-and-launch/SKILL.md": "484ae834c0f15dbbce90f7bd9e98f00c7489723bdbcc06cc52ce4b7836b58a6f",
     "skills/addy-osmani-shipping-and-launch/references/shared/accessibility-checklist.md": "290870b5d6b00d4e359c28c0fb98ea5ac625cd651bde3cbe276d61a39e69d743",
     "skills/addy-osmani-shipping-and-launch/references/shared/definition-of-done.md": "d1c75d2ae65d2c7a9cd01f93fa8de63e00e75f2fe5d08be224d576157054dcee",
-    "skills/addy-osmani-shipping-and-launch/references/shared/performance-checklist.md": "ce946457d4a502846e781a2747cf6af50bcc79b1957a66dc024f50557e8982e1",
-    "skills/addy-osmani-shipping-and-launch/references/shared/security-checklist.md": "594615c28ae13b90c53bf723aa5d43fd96dc2f0e707b3f56727dc91243a2815a",
+    "skills/addy-osmani-shipping-and-launch/references/shared/performance-checklist.md": "2b1b2d239427dfd4a2bcd551f17b64ba890c8c14f2f5e973011b27038f06015f",
+    "skills/addy-osmani-shipping-and-launch/references/shared/security-checklist.md": "f3b3c226fad0c11df5c2e4f658c045064954ced9b5dca460ea92a0c33babf8d0",
     "skills/addy-osmani-source-driven-development/SKILL.md": "5ca4ce3be3edc334ca2e3900da3bceda301522d67994103d750227809081c6e3",
-    "skills/addy-osmani-spec-driven-development/SKILL.md": "abec21876ba8cada48cab67e242230e0201b4a46a5cb0836048d1bc11f6c0476",
-    "skills/addy-osmani-test-driven-development/SKILL.md": "cf339c5782d976d712aa53199362e67002634a554dea4666382d1171cc72c069",
+    "skills/addy-osmani-spec-driven-development/SKILL.md": "8354471775961b8a7bcbbb3f092d6de3bbec6394f304c1d4c47a1a75764173c3",
+    "skills/addy-osmani-test-driven-development/SKILL.md": "5b343e75647d721cbf092aa68ccccd8231d6aba53cddf446a000857ee79a3399",
     "skills/addy-osmani-test-driven-development/references/shared/testing-patterns.md": "8607fda9150f639eae3097d322399e08c5978cce56fe3a3c6291553cb89edf88",
     "skills/addy-osmani-using-agent-skills/SKILL.md": "d823a072064d9163c0a4601e2ea9aa999ebadc192458264b153441e947f29163",
     "skills/addy-osmani-using-agent-skills/references/shared/definition-of-done.md": "d1c75d2ae65d2c7a9cd01f93fa8de63e00e75f2fe5d08be224d576157054dcee",
-    "skills/api-and-interface-design/SKILL.md": "cc5e2166c484b2c297e8253f56e7525e5031f81d66101ca4e760ef378ea6bad0",
+    "skills/api-and-interface-design/SKILL.md": "4c26e25ed6bdb60001aba81d5f106751fccc8e5830343c0989c7a0d04f4250db",
     "skills/browser-testing-with-devtools/SKILL.md": "16375691721c2dd26b36037d2090509ea5c10628f336161a591900e25ca3fd00",
-    "skills/ci-cd-and-automation/SKILL.md": "db0d56d0c442442cc63bf7bc746ec71229535537e1c836309dfe5ece7c273b36",
+    "skills/ci-cd-and-automation/SKILL.md": "2b50235b7747849954d844de7730f6dea2e7905cc745bd6cbd4d8770aa45d5d1",
     "skills/code-review-and-quality/SKILL.md": "56a436f56ccc9863081f57ea779f7a8c5b043eab13c3031240d23582d849313d",
     "skills/code-review-and-quality/references/shared/agent-first-clis.md": "3ed1e7200a9abde33a251b9b3f3df5d0886145cf89858829c915f70c9203cb60",
-    "skills/code-review-and-quality/references/shared/performance-checklist.md": "ce946457d4a502846e781a2747cf6af50bcc79b1957a66dc024f50557e8982e1",
-    "skills/code-review-and-quality/references/shared/security-checklist.md": "594615c28ae13b90c53bf723aa5d43fd96dc2f0e707b3f56727dc91243a2815a",
-    "skills/code-simplification/SKILL.md": "e13b433345e6bf425c3625442ac1b3507b371c18d7ea3e3db822da7a7f742a29",
-    "skills/constraint-driven-development/SKILL.md": "4b8934e4026745ae663dbe80150230f2bbcdbb3dec49a6fbcaef23e07f34b22a",
-    "skills/constraint-driven-development/references/floor-guard.md": "db4d4d84a272114bea5dde730119e7ad5f204c23a7610bd31042fa2202e9f2b8",
+    "skills/code-review-and-quality/references/shared/performance-checklist.md": "2b1b2d239427dfd4a2bcd551f17b64ba890c8c14f2f5e973011b27038f06015f",
+    "skills/code-review-and-quality/references/shared/security-checklist.md": "f3b3c226fad0c11df5c2e4f658c045064954ced9b5dca460ea92a0c33babf8d0",
+    "skills/code-simplification/SKILL.md": "da3d7cca5453e830f7822f31cb17d8ba7e41fd50cca1cb21e6395783cb36dcf3",
+    "skills/constraint-driven-development/SKILL.md": "c4d6a5de1ed4a82073d2ffa60301766e250ffd628ca5cfd98856cafd2a35a9ca",
+    "skills/constraint-driven-development/references/floor-guard.md": "f735624ff54327b72b0473e86c6d7a4c73769305ef863449b0f959758beb5710",
     "skills/constraint-driven-development/scripts/quality-gate.mjs": "460decdd1365c8bedb2538e9e4b7b248693bd78ea662268b314df4f5907d5fc2",
     "skills/context-engineering/SKILL.md": "aaa46e0956c9c46a303772134fde44aab75db05a36b851b0b72526fb545650a7",
     "skills/context-engineering/references/shared/agent-first-clis.md": "3ed1e7200a9abde33a251b9b3f3df5d0886145cf89858829c915f70c9203cb60",
-    "skills/debugging-and-error-recovery/SKILL.md": "1d3cf0730acb9d03f924689c9cde5f4f1afdc3d05cc6153a5e318299f8aa8db4",
+    "skills/debugging-and-error-recovery/SKILL.md": "146313fe5b5091d583f63a39d0ca8fc69f65ad87e88c58c950a06639c190292f",
     "skills/debugging-and-error-recovery/references/shared/agent-first-clis.md": "3ed1e7200a9abde33a251b9b3f3df5d0886145cf89858829c915f70c9203cb60",
-    "skills/deprecation-and-migration/SKILL.md": "1896d7db836fc067e2856739664db9ff5bb642526fdff2126d08ec0d588da4b7",
+    "skills/deprecation-and-migration/SKILL.md": "ba524b037560f03af732ee8ef3ea0bd803e9da68c6a1f22655c92bff41249f90",
     "skills/documentation-and-adrs/SKILL.md": "e346deb22a9aa12f1983663a8c36b463f6a3ab4281d9005f3a03f86b99e5cad9",
     "skills/doubt-driven-development/SKILL.md": "f2f381941259630dde8163c7a1640b04b8a4675f0b25d3db3cf7e73abc4c64f8",
     "skills/doubt-driven-development/references/shared/orchestration-patterns.md": "61e543d86f19f86b83074f8c1c769455c7085a2c72dd47b1da21a8c63785be4a",
-    "skills/frontend-ui-engineering/SKILL.md": "f433fd2f53ed5310855e6c4135a0ba073818f2266e92f64b4ad561da046ff21a",
+    "skills/frontend-ui-engineering/SKILL.md": "61c733769a0af845fdb496bced5ee3e308d7e0491eec8d829b4a90e59b4b853c",
     "skills/frontend-ui-engineering/references/shared/accessibility-checklist.md": "290870b5d6b00d4e359c28c0fb98ea5ac625cd651bde3cbe276d61a39e69d743",
     "skills/git-workflow-and-versioning/SKILL.md": "eda099c54b9fd33ae280b315dba346d6ef56f3cba93f5f1940b71888ef794dd1",
     "skills/git-workflow-and-versioning/references/shared/agent-first-clis.md": "3ed1e7200a9abde33a251b9b3f3df5d0886145cf89858829c915f70c9203cb60",
@@ -206,21 +206,21 @@
     "skills/observability-and-instrumentation/SKILL.md": "34a1c3889dfd2558692fcbf1ada020e71f41116722e30c1a7dbeb6268953d4cc",
     "skills/observability-and-instrumentation/references/shared/observability-checklist.md": "25fcd0e854596a5ab6f11b002050d245bf78f5ae0fcbd1df699b89451ae0e1e8",
     "skills/performance-optimization/SKILL.md": "4faf8222e2f1adf55458501bb3ab16fee81b229041421a8b733feb545af26853",
-    "skills/performance-optimization/references/optimization-patterns.md": "2960077018e29187de159ba026ce4e7e74fd18d52fdef7046f352fc184f78b80",
-    "skills/performance-optimization/references/shared/performance-checklist.md": "ce946457d4a502846e781a2747cf6af50bcc79b1957a66dc024f50557e8982e1",
+    "skills/performance-optimization/references/optimization-patterns.md": "49574da9a3bdc55b15779a124cb4bfbc9e61116f5253329b676c88fdaa443550",
+    "skills/performance-optimization/references/shared/performance-checklist.md": "2b1b2d239427dfd4a2bcd551f17b64ba890c8c14f2f5e973011b27038f06015f",
     "skills/planning-and-task-breakdown/SKILL.md": "79a81f25f4e32ad94fb654e6fa85f63cc69455f1ff2edc8704647d4e0d6c23e1",
     "skills/planning-and-task-breakdown/references/shared/definition-of-done.md": "d1c75d2ae65d2c7a9cd01f93fa8de63e00e75f2fe5d08be224d576157054dcee",
-    "skills/security-and-hardening/SKILL.md": "61eb8050566ffab5ab0f891c247cacae615f685b83f0d9e02283561761ea692b",
-    "skills/security-and-hardening/references/hardening-patterns.md": "873ee9a5a7471c09e828923975acb5f2acde3ccabbe53f6d68380e3f8c7508a5",
-    "skills/security-and-hardening/references/shared/security-checklist.md": "594615c28ae13b90c53bf723aa5d43fd96dc2f0e707b3f56727dc91243a2815a",
+    "skills/security-and-hardening/SKILL.md": "a2b4fa196f1122f1102a03ef35729eb2c0fe54e9b161c657c6bba0ba138cab59",
+    "skills/security-and-hardening/references/hardening-patterns.md": "c7ecbd4442818f4885115b37d6610e92e3c980b482a60b05d57c69506c07e745",
+    "skills/security-and-hardening/references/shared/security-checklist.md": "f3b3c226fad0c11df5c2e4f658c045064954ced9b5dca460ea92a0c33babf8d0",
     "skills/shipping-and-launch/SKILL.md": "ba569d7e9252c3c946794fd310dff3adc5361ba16e8062a03a8ae73a9fe84b08",
     "skills/shipping-and-launch/references/shared/accessibility-checklist.md": "290870b5d6b00d4e359c28c0fb98ea5ac625cd651bde3cbe276d61a39e69d743",
     "skills/shipping-and-launch/references/shared/definition-of-done.md": "d1c75d2ae65d2c7a9cd01f93fa8de63e00e75f2fe5d08be224d576157054dcee",
-    "skills/shipping-and-launch/references/shared/performance-checklist.md": "ce946457d4a502846e781a2747cf6af50bcc79b1957a66dc024f50557e8982e1",
-    "skills/shipping-and-launch/references/shared/security-checklist.md": "594615c28ae13b90c53bf723aa5d43fd96dc2f0e707b3f56727dc91243a2815a",
+    "skills/shipping-and-launch/references/shared/performance-checklist.md": "2b1b2d239427dfd4a2bcd551f17b64ba890c8c14f2f5e973011b27038f06015f",
+    "skills/shipping-and-launch/references/shared/security-checklist.md": "f3b3c226fad0c11df5c2e4f658c045064954ced9b5dca460ea92a0c33babf8d0",
     "skills/source-driven-development/SKILL.md": "36d95022095067b424c533041132e03577be99d4eb8165d30d76f1bb719e04c8",
-    "skills/spec-driven-development/SKILL.md": "516eaa5fbe8b1dd2e3a675f0a4361443d3828c41aec04750ae4b3143bb4f82ed",
-    "skills/test-driven-development/SKILL.md": "e091e4569a448c03bce50e2eef565f10c04a24d58392b454ae625804132f2ac0",
+    "skills/spec-driven-development/SKILL.md": "fe96f4a4bfe091f82572e8d89c218e02497a6cc0768aa2c1c178206e842ef054",
+    "skills/test-driven-development/SKILL.md": "ea8255e92ef5c1afc69abdd769cfb394a909360ddac1c11fd8197a1f8c8ec84c",
     "skills/test-driven-development/references/shared/testing-patterns.md": "8607fda9150f639eae3097d322399e08c5978cce56fe3a3c6291553cb89edf88",
     "skills/using-agent-skills/SKILL.md": "64480af1093a735cc8844ffe6157295a7920c4d5e4160b7c1967098a4545c5f3",
     "skills/using-agent-skills/references/shared/definition-of-done.md": "d1c75d2ae65d2c7a9cd01f93fa8de63e00e75f2fe5d08be224d576157054dcee"
@@ -229,11 +229,11 @@
   "skills": {
     "accessibility-engineering": {
       "sourcePath": "skills/accessibility-engineering",
-      "upstreamHash": "efb90707c5768a31bcd546c58011df616f6ba97ec562e5d657826cd790c47fa9"
+      "upstreamHash": "9e2a2936e1f9a35e909b9c953b76a95381d2f5ce7843cee4e0d11e35b8b5bc38"
     },
     "api-and-interface-design": {
       "sourcePath": "skills/api-and-interface-design",
-      "upstreamHash": "01df3b85060f023aa174a97cfcdb68a16e8c0b33b3dc9baf6219f114a42c5aaf"
+      "upstreamHash": "86018cb286059d489b2c10e59275bea8390a0395eb910dcafd6daa546e0f16d9"
     },
     "browser-testing-with-devtools": {
       "sourcePath": "skills/browser-testing-with-devtools",
@@ -241,19 +241,19 @@
     },
     "ci-cd-and-automation": {
       "sourcePath": "skills/ci-cd-and-automation",
-      "upstreamHash": "225e0dd91ab84dab8c76f423a8d556338579f8148441d87cdf2cef33b7abdbc0"
+      "upstreamHash": "785eff90ca70a7879a4ebb467312b8c614bdf4655bacb0d493ff613b4bf1e51d"
     },
     "code-review-and-quality": {
       "sourcePath": "skills/code-review-and-quality",
-      "upstreamHash": "83b267e4c8d50829b2b96065970897229834838350d62ff4a53f4ea27f329904"
+      "upstreamHash": "e4df0943b95f0fafc05568c97dd727498da67693014953fe4a6e6a6913d60af4"
     },
     "code-simplification": {
       "sourcePath": "skills/code-simplification",
-      "upstreamHash": "72093ce7927931b1680b20b0a93a8430e9872bd9932f9252e9b6deddcb18902c"
+      "upstreamHash": "a9d29ceaedc6ab567fa3bce858877b99cb9cb8681ccd97dad06f09dd3e35fb48"
     },
     "constraint-driven-development": {
       "sourcePath": "skills/constraint-driven-development",
-      "upstreamHash": "e8fa8a6b3929df8d25b31fe792eebefdf5137ccad74fed953f9fee04c37e8568"
+      "upstreamHash": "a875d98a98970c96bbca840ce92d3b76f0e87ef017ad82651d5696807b2e51e9"
     },
     "context-engineering": {
       "sourcePath": "skills/context-engineering",
@@ -261,11 +261,11 @@
     },
     "debugging-and-error-recovery": {
       "sourcePath": "skills/debugging-and-error-recovery",
-      "upstreamHash": "1808589eed2a028f54dac6157639ece155c3196ac817dc127d879e67516728a9"
+      "upstreamHash": "c0fce399c7b52a65c123b7ffb3ce649818260b35aaa9e16e0f8e6b418ecf738f"
     },
     "deprecation-and-migration": {
       "sourcePath": "skills/deprecation-and-migration",
-      "upstreamHash": "34382739478c2364dc5a8a660e2bfa1b40b74a125fb67360a2c2a28e0151bd34"
+      "upstreamHash": "1fc70f276ca909612521d530b1b1549b5f2a364e2f03e0dc1c57b3bb8f40ccfd"
     },
     "documentation-and-adrs": {
       "sourcePath": "skills/documentation-and-adrs",
@@ -277,7 +277,7 @@
     },
     "frontend-ui-engineering": {
       "sourcePath": "skills/frontend-ui-engineering",
-      "upstreamHash": "75cb392c93dd6f3c562e236649b669561c94328329187195707cb4214c75f7b5"
+      "upstreamHash": "ce94df95a4ea40c51cf03cc55cb55c4c9e3768abebd78229528995c78ff45637"
     },
     "git-workflow-and-versioning": {
       "sourcePath": "skills/git-workflow-and-versioning",
@@ -301,7 +301,7 @@
     },
     "performance-optimization": {
       "sourcePath": "skills/performance-optimization",
-      "upstreamHash": "c678599673d970ed8bf7f6f1013617d14e8a32159f46f965c1bc96606e458114"
+      "upstreamHash": "c3354cd8a5c38ec978d5f7c6f6a073b8e1824847d4c194d7415d9a1ca334d39b"
     },
     "planning-and-task-breakdown": {
       "sourcePath": "skills/planning-and-task-breakdown",
@@ -309,11 +309,11 @@
     },
     "security-and-hardening": {
       "sourcePath": "skills/security-and-hardening",
-      "upstreamHash": "36e84f3e93a845fcc2ffe279095d4ba5435497df288a01f369ba8e0ba4a6c63c"
+      "upstreamHash": "5be2c3a9d65a1779f60df4f881f1315b3c613fe7db6ac6db9a216913f084ada9"
     },
     "shipping-and-launch": {
       "sourcePath": "skills/shipping-and-launch",
-      "upstreamHash": "387e836a0f6035a9155d8b68f0238a5e4dc71755bc4a08fada1bfdcd5c8de85f"
+      "upstreamHash": "8f100f4f7f8a235e42a3eff973d2f7a3c110a1cbd1fd7b43d708c442722f9a68"
     },
     "source-driven-development": {
       "sourcePath": "skills/source-driven-development",
@@ -321,17 +321,17 @@
     },
     "spec-driven-development": {
       "sourcePath": "skills/spec-driven-development",
-      "upstreamHash": "ca5f32d9b256720a7a4daa7bc3d824d99d1d96231309b3414b3af789559040d4"
+      "upstreamHash": "9aed7b12d3d06f930b0dae9f93d65dd71ba4d3b33a6c31a34a468bb5df0c51f7"
     },
     "test-driven-development": {
       "sourcePath": "skills/test-driven-development",
-      "upstreamHash": "f72254cd8ad5d8685a98ecf63fd98f3fc57d4b43552e5196e569d90a269da718"
+      "upstreamHash": "1c573caa28e7a840f8500ee8bca84ad5e021a9d8187ae4c76dc40cbcb8adaab5"
     },
     "using-agent-skills": {
       "sourcePath": "skills/using-agent-skills",
       "upstreamHash": "4f4eb45d1639e14b50915686ac8740af9b6922cd2ae6cdc94255bac1edd3ffdc"
     }
   },
-  "upstreamCommit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
-  "upstreamVersion": "0.6.19"
+  "upstreamCommit": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
+  "upstreamVersion": "0.6.22"
 }

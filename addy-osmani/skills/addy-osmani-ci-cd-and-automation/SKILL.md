@@ -204,7 +204,14 @@ deploy-preview:
   steps:
     - uses: actions/checkout@v6
     - name: Deploy preview
-      run: npx vercel --token=${{ secrets.VERCEL_TOKEN }}
+      env:
+        VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+        # Name the project: a fresh checkout has no .vercel folder, and the CLI
+        # can't ask on a runner. `npx vercel link` writes both IDs to
+        # .vercel/project.json on your machine.
+        VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+        VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+      run: npx vercel --token "$VERCEL_TOKEN"
 ```
 
 ### Feature Flags
@@ -284,6 +291,8 @@ Production secrets  → Stored in deployment platform / vault
 ```
 
 CI should never have production secrets. Use separate secrets for CI testing.
+
+A fresh worktree or CI checkout omits gitignored fixtures (`.env`, seed data, generated demo content). Provision them explicitly before the quality gate runs, or the gate validates a different environment than you think it does.
 
 ## Automation Beyond CI
 
@@ -366,7 +375,7 @@ jobs:
 
 | Rationalization | Reality |
 |---|---|
-| "CI is too slow" | Optimize the pipeline (see CI Optimization below), don't skip it. A 5-minute pipeline prevents hours of debugging. |
+| "CI is too slow" | Optimize the pipeline (see CI Optimization above), don't skip it. A 5-minute pipeline prevents hours of debugging. |
 | "This change is trivial, skip CI" | Trivial changes break builds. CI is fast for trivial changes anyway. |
 | "The test is flaky, just re-run" | Flaky tests mask real bugs and waste everyone's time. Fix the flakiness. |
 | "We'll add CI later" | Projects without CI accumulate broken states. Set it up on day one. |

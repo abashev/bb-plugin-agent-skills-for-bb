@@ -4,7 +4,7 @@ Plugin code is distributed under the root [MIT license](LICENSE). It is adapted 
 
 The bundled skills are copyright 2025 Addy Osmani and distributed under his [MIT license](addy-osmani/LICENSE), preserved verbatim.
 <!-- upstream:start -->
-The source is [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) at commit `57d90c8b288b6d87787e6451f24af6e095ef4488` (2026-12-03), plugin manifest version 0.6.19.
+The source is [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) at commit `abeb209c43eb9fff62ab078d48c16d8d11d6257c` (2026-12-30), plugin manifest version 0.6.22.
 <!-- upstream:end -->
 Every skill in `addy-osmani/skills/` is included. Canonical skill files remain unchanged. Alias copies (`addy-osmani-<name>`) change only the frontmatter name.
 
